@@ -1,271 +1,93 @@
+
 # Pascal Nague
 
-**Computer Science Student @ RPTU Kaiserslautern-Landau**  
-**Aspiring AI Solutions Consultant | Generative AI · Machine Learning · Intelligent Systems**
+**Computer Science student at RPTU Kaiserslautern-Landau**  
+**Interested in AI consulting, generative AI and applied machine learning**
 
-*Bridging AI Technology and Business Value.*
+I study computer science at RPTU Kaiserslautern-Landau. Most of my experience so far comes from university and independent projects involving machine learning, data processing, APIs and software testing.
 
-I am a Computer Science student at **RPTU Kaiserslautern-Landau**, with a strong interest in **AI Consulting, Generative AI, and the practical application of intelligent systems**.
+These projects have also shaped what I want to do next. I am interested in how organizations choose AI use cases, compare possible solutions and decide whether a prototype is ready for practical use. I would like to work in AI consulting, bringing technical understanding to discussions about requirements, feasibility and implementation.
 
-What motivates me most is understanding how artificial intelligence can solve real problems: identifying opportunities, exploring technological options, evaluating feasibility, and turning complex AI concepts into clear, actionable solutions.
+[Portfolio](https://portfolio.naguepc.de/) · [LinkedIn](https://www.linkedin.com/in/pascal-nague/) · [Repositories](https://github.com/MrNague?tab=repositories)
 
-My technical background spans **machine learning systems, data engineering, model evaluation, and AI application development**. Through academic and independent projects, I have gained hands-on experience with the capabilities, limitations, and engineering challenges of AI technologies.
-
-My long-term goal is to work as an **AI Solutions Consultant**, combining technical understanding, solution design, analytical thinking, and communication to help organizations make informed decisions about AI.
-
-**[Portfolio](https://portfolio.naguepc.de/)** · **[LinkedIn](https://www.linkedin.com/in/pascal-nague/)** · **[GitHub Projects](https://github.com/MrNague?tab=repositories)**
-
----
-
-## 🎯 Professional Direction
-
-### AI Consulting & Intelligent Solutions
-
-I am particularly interested in the intersection of **artificial intelligence, business challenges, and technology strategy**.
-
-My areas of interest include:
-
-- **AI Use Case Discovery** — identifying business problems where AI could create measurable value
-- **AI Solution Design** — exploring suitable technologies, architectures, and implementation approaches
-- **Generative AI & LLMs** — understanding applications involving language models, document retrieval, and intelligent automation
-- **AI Evaluation & Feasibility** — assessing performance, reliability, limitations, and practical constraints
-- **AI Transformation** — exploring how organizations can integrate AI into existing processes
-- **Technical Communication** — translating complex technological concepts into understandable recommendations
-
-I believe successful AI adoption requires more than selecting a powerful model. It requires understanding the problem, evaluating alternatives, considering risks, and communicating realistic expectations.
-
-**My guiding approach: Understand → Evaluate → Design → Validate → Communicate.**
-
----
-
-## 🧪 Selected Technical Projects
-
-My projects provide the technical foundation for my interest in AI Consulting.
-
-They allow me to explore not only what AI technologies can do, but also **where they work, where they fail, and which trade-offs matter when considering practical applications**.
-
-### ImmoLens — Real Estate Price Prediction Application
-
-**Applied Machine Learning | AI Application Design | Active Development**
-
-ImmoLens explores how machine learning can be integrated into an application for estimating residential property prices.
-
-The project covers:
-
-- Data preparation and feature engineering
-- Random Forest regression and model evaluation
-- Model artifact management and prediction workflows
-- REST API development with FastAPI
-- React-based user interface
-- Input validation and automated testing
-- Prediction history and model methodology features under development
-
-**Important limitation:** The current system uses synthetic training data. Its results support engineering experimentation and application validation, not reliable real-world property valuation.
-
-**What this project demonstrates**
-
-The project provides practical experience with the components involved in an AI-enabled application, from data preparation and prediction to user interaction.
-
-It also illustrates an important consulting consideration: **a working AI prototype is not automatically a validated business solution**.
-
-**Technologies:** `Python` · `Scikit-learn` · `FastAPI` · `React` · `Pandas` · `pytest`
-
-[View repository](https://github.com/MrNague/Immobilien-Vorhersage-projekt)
-
----
+## Projects
 
 ### Minimal Dependency Dataset Library for PyTorch
 
-**Machine Learning Systems | Performance Evaluation | Completed Bachelor Project at DFKI**
+**Completed Bachelor Project at DFKI**
 
-Developed during my completed Bachelor Project at the **German Research Center for Artificial Intelligence (DFKI)**.
+I developed a lightweight image data-loading library built around Parquet files and compared its performance with the standard PyTorch DataLoader.
 
-The project investigates a lightweight, Parquet-backed data-loading architecture for PyTorch training workflows.
+The project involved concurrent loading and batching, throughput measurement, profiling and experiments with 1 to 32 workers. In the original benchmark, the custom implementation reached approximately **3,245 samples per second with 16 workers**, under the tested configuration.
 
-My work included:
+I later ran another comparison using a 10,000-image subset of Food-101. The custom loader was competitive at low worker counts, but PyTorch scaled better on that workload. I kept both results because the second experiment changed the interpretation of the first: performance depended on the dataset and test conditions.
 
-- Designing a Parquet-backed dataset implementation
-- Developing concurrent data-loading and batching components
-- Implementing performance measurements
-- Conducting scalability experiments with 1–32 workers
-- Comparing results against the standard PyTorch DataLoader
-- Investigating bottlenecks and architectural trade-offs
+`Python` · `PyTorch` · `PyArrow` · `Parquet` · `Concurrency` · `SLURM`
 
-The original benchmark reached approximately **3,245 samples/second with 16 workers** under the tested configuration.
-
-To examine whether the results generalized, I subsequently conducted an independent validation experiment using a reproducible **10,000-image subset of Food-101**.
-
-This experiment revealed an important limitation: the custom loader remained competitive at low worker counts, while PyTorch scaled more effectively under the new workload.
-
-**What this project demonstrates**
-
-This experience strengthened my ability to evaluate technologies through measurable evidence rather than assumptions.
-
-A central lesson was that **a solution performing well in one environment may not be the best choice under different conditions**.
-
-That principle is especially relevant when comparing AI technologies or recommending technical approaches.
-
-**Technologies:** `Python` · `PyTorch` · `PyArrow` · `Parquet` · `Concurrency` · `Benchmarking` · `SLURM`
-
-[Main repository](https://github.com/MrNague/minimal-dataset-pytorch) · [Food-101 validation](https://github.com/MrNague/food101-dataloader-benchmark)
-
----
+[Project code](https://github.com/MrNague/minimal-dataset-pytorch) · [Food-101 benchmark](https://github.com/MrNague/food101-dataloader-benchmark)
 
 ### Speech & LLM Quality Lab
 
-**AI Quality & Evaluation | Active Development**
+**Ongoing project**
 
-An ongoing project focused on evaluating speech recognition systems and improving the reliability of AI evaluation workflows.
+I am developing tools to evaluate speech-recognition results and check the quality of the data used for evaluation. The work is organized around three practical questions: Are the references trustworthy? How should recognition errors be measured? Can the measurements be reproduced?
 
-The project distinguishes three essential dimensions of AI quality:
+The current implementation includes:
 
-**Data Quality**  
-Are the input samples, reference data, and metadata trustworthy?
+- A Python package and command-line interface
+- Audio manifests and JSON Schema validation
+- ASR pilot tooling and WER/CER calculations
+- Automated tests and reporting utilities
+- Data provenance and reference-review workflows
 
-**Model Quality**  
-What errors does the model produce, and how can those errors be measured?
+A revised peer beta and further evaluation features are still under development.
 
-**Software Quality**  
-Can the evaluation workflow validate inputs, reproduce measurements, and generate reliable reports?
+`Python` · `ASR` · `pytest` · `JSON Schema` · `WER/CER`
 
-Implemented components include:
+[Project code](https://github.com/MrNague/speech-llm-quality-lab)
 
-- Modular Python package and command-line interface
-- Audio manifest and JSON Schema validation
-- ASR pilot tooling
-- Word Error Rate (WER) and Character Error Rate (CER) computation
-- Automated tests and validation workflows
-- Reporting utilities
-- Reference-review and provenance workflows
-- Local model preparation and hardware checks
+### ImmoLens
 
-A revised peer beta and additional evaluation features remain under development.
+**Real estate price prediction prototype · Ongoing**
 
-**What this project demonstrates**
+ImmoLens is an application for experimenting with residential property price estimation. It combines a Random Forest regression model, a FastAPI backend and a React frontend.
 
-The project explores a fundamental question in applied AI:
+I have worked on data preparation, model evaluation, prediction endpoints, input validation and automated tests. Prediction history and explanations of the model's methodology are still being developed.
 
-**How can we determine whether an AI system is reliable enough for its intended purpose?**
+**The model currently uses synthetic training data.** Its predictions are useful for testing the application workflow, not for estimating actual property values.
 
-Understanding evaluation, data quality, and limitations is essential when assessing the suitability of AI solutions.
+`Python` · `Scikit-learn` · `FastAPI` · `React` · `Pandas` · `pytest`
 
-**Technologies:** `Python` · `ASR` · `pytest` · `JSON Schema` · `WER/CER` · `Data Validation` · `Model Evaluation`
-
-[View repository](https://github.com/MrNague/speech-llm-quality-lab)
-
----
+[Project code](https://github.com/MrNague/Immobilien-Vorhersage-projekt)
 
 ### YOLO Webcam Detection
 
-**Computer Vision | AI Application Integration**
+**Computer vision application**
 
-A modular real-time object detection application using a pretrained YOLOv8 model and OpenCV.
+A webcam application using YOLOv8 and OpenCV for real-time object detection. It includes person filtering, configurable alert conditions, screenshot capture and FPS statistics. I built it to test how webcam capture, model inference and alerts work together in a modular application.
 
-The application includes:
+`Python` · `YOLOv8` · `OpenCV`
 
-- Webcam capture and real-time processing
-- YOLO inference integration
-- Person detection and filtering
-- Configurable alert conditions
-- Automated screenshot capture
-- FPS and runtime statistics
-- Modular application components
+[Project code](https://github.com/MrNague/yolo-webcam-detection)
 
-**What this project demonstrates**
+## University and community
 
-This project explores the difference between running an AI model and integrating that model into a usable application.
+- **B.Sc. Computer Science, RPTU Kaiserslautern-Landau.** My coursework includes algorithms, machine learning, software systems and data visualization.
+- **Bachelor seminar: Survey of LLMs for Retrieval from Long, Multi-page Documents.** I am reviewing research on document representation, retrieval methods and evaluation. This is a literature survey, not an implemented retrieval system.
+- **JustCode-KL.** I mentor students working on programming fundamentals and early software projects.
 
-It provided practical experience with real-time inference, application behavior, and operational considerations.
+## Technical background
 
-**Technologies:** `Python` · `YOLOv8` · `OpenCV` · `Computer Vision`
+- **Languages:** Python, JavaScript, SQL
+- **ML and data:** PyTorch, Scikit-learn, Pandas, PyArrow, Parquet, YOLOv8
+- **Applications:** FastAPI, REST APIs, Pydantic, React, HTML, CSS
+- **Testing and tools:** pytest, JSON Schema, Git, GitHub, Docker, Linux
+- **Methods:** model evaluation, benchmarking, profiling, data validation
 
-[View repository](https://github.com/MrNague/yolo-webcam-detection)
+## What I'm looking for
 
----
+I am seeking a **Werkstudent position in AI consulting, AI solutions or AI-related digital transformation**. I am particularly interested in work that involves understanding a business problem, assessing an AI use case, developing a prototype or evaluating possible technical approaches.
 
-## 🛠 Technical Foundation
+My projects give me a technical starting point. I want to learn how that work connects to client requirements, trade-offs and decisions in a professional consulting environment.
 
-My technical background helps me understand AI solutions beyond their user interfaces, including the data, models, infrastructure, and evaluation processes behind them.
-
-| Area | Technologies & Practices |
-|---|---|
-| **Programming** | Python, JavaScript, SQL |
-| **Machine Learning** | PyTorch, Scikit-learn, YOLOv8 |
-| **Data & ML Systems** | Pandas, PyArrow, Parquet, Data Pipelines |
-| **Backend & APIs** | FastAPI, REST APIs, Pydantic |
-| **Frontend** | React, HTML, CSS, JavaScript |
-| **AI Evaluation** | Model Metrics, WER/CER, Benchmarking, Data Validation |
-| **Testing & Quality** | pytest, Automated Testing, JSON Schema |
-| **Development Tools** | Git, GitHub, Docker, Linux, Windows |
-| **Performance & Research** | Concurrency, Profiling, SLURM, Reproducible Experiments |
-
-These technologies represent my technical foundation, not a claim of professional expertise in every area.
-
----
-
-## 🎓 Academic Background
-
-### B.Sc. Computer Science — RPTU Kaiserslautern-Landau
-
-**Expected graduation: 2027**
-
-My academic studies provide a foundation in computer science, algorithms, software systems, and intelligent technologies.
-
-Current areas of study include:
-
-- **Engineering with GenAI**
-- **Algorithms and Data Structures**
-- **Data Visualization**
-- **Computational Geometry**
-- **Secure Systems**
-
-### Bachelor Project — DFKI
-
-**Completed**
-
-Developed and evaluated an experimental PyTorch data-loading architecture, including concurrency, performance benchmarks, and external validation.
-
-### Bachelor Seminar — LLM-Based Document Retrieval
-
-**Literature-Based Research**
-
-*Survey of LLMs for Retrieval from Long, Multi-page Documents*
-
-Studying and comparing research approaches to information retrieval from long documents, including the challenges of document representation, context length, retrieval strategies, and evaluation.
-
-This seminar is a **literature survey**, not an implemented retrieval system.
-
-### Technical Mentoring — JustCode-KL
-
-Supporting student project development, collaborative engineering practices, and foundational programming skills.
-
----
-
-## 💼 Career Direction & Opportunities
-
-I am working toward a career in **AI Consulting and AI Solutions**, where I can combine my computer science background with my interests in problem-solving, solution design, and communication.
-
-I am particularly interested in **Werkstudent opportunities** involving:
-
-- AI Consulting and AI Solutions
-- Generative AI and LLM Applications
-- AI-Driven Digital Transformation
-- AI Use Case Analysis and Feasibility Assessment
-- Intelligent Automation and AI Prototyping
-- AI Evaluation and Technology Assessment
-
-I am especially motivated by environments where I can learn how organizations identify AI opportunities, evaluate technological alternatives, design solutions, and communicate recommendations to stakeholders.
-
-My objective is to develop into a consultant who can **understand both the technology and the business problem it is intended to solve**.
-
----
-
-## 🌐 Let's Connect
-
-I welcome opportunities to exchange ideas about **AI applications, Generative AI, intelligent systems, and practical AI adoption**.
-
-**[Explore my portfolio](https://portfolio.naguepc.de/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/pascal-nague/)**
-
----
-
-*Understand the problem. Evaluate the technology. Design the solution. Create meaningful value.*
+You can find more about my work on my [portfolio](https://portfolio.naguepc.de/) or reach me through [LinkedIn](https://www.linkedin.com/in/pascal-nague/).
