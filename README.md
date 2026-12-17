@@ -1,11 +1,9 @@
 # Pascal Nague
 
-**AI Consulting & Engineering with Generative AI**  
+**Applied AI Engineering: LLM Evaluation, RAG and Benchmarking**  
 Computer Science student at RPTU Kaiserslautern-Landau
 
-My work connects AI use-case assessment, technical implementation and evaluation. I am interested in understanding what an organization needs, identifying where AI can add value and building solutions that can be tested against clear requirements.
-
-I approach generative AI with an engineering mindset: understand the problem before choosing a model, develop a practical prototype, measure its performance and document its limitations.
+I build AI systems and measure whether they work. My work connects technical implementation, evaluation and AI use-case assessment: understand the problem before choosing a model, develop a practical prototype, measure its performance and document its limitations.
 
 My technical foundation comes from machine learning, data engineering, software development and reproducible experimentation. I bring these disciplines together to explore reliable AI applications.
 
@@ -13,10 +11,11 @@ My technical foundation comes from machine learning, data engineering, software 
 
 ## Areas of focus
 
-- **AI Consulting & Solution Design:** problem framing, use-case assessment, feasibility analysis and technical decision-making.
 - **Generative AI & Evaluation:** LLM evaluation, speech recognition quality, test design, error analysis and AI-assisted development.
+- **Retrieval & Document Question Answering:** evidence retrieval from long documents, comparison of retrieval strategies on quality and cost.
 - **AI Engineering:** application prototyping, APIs, data pipelines, automation and model integration.
 - **AI System Performance:** benchmarking, profiling, reproducibility and workload-dependent validation.
+- **AI Use-Case Assessment:** problem framing, feasibility analysis and technical decision-making.
 
 ## Projects
 
@@ -112,9 +111,9 @@ The project explores how model inference, live data capture and application logi
 
 ## Professional opportunities
 
-I am open to **Werkstudent positions and technical collaborations in AI Consulting, AI Engineering, Generative AI and AI-related digital transformation**.
+I am looking for a **Werkstudent position in AI Engineering, Generative AI and LLM evaluation**, and I am open to technical collaborations in these areas.
 
-I am particularly interested in work that connects business requirements to technical decisions: assessing AI use cases, designing and implementing prototypes, evaluating model quality and communicating trade-offs.
+I am particularly interested in work where model quality has to be measured and explained: designing and implementing prototypes, evaluating retrieval and generation, and communicating trade-offs between quality, speed and cost.
 
 My goal is to contribute to AI solutions that address real needs and whose results can be measured, understood and explained.
 
