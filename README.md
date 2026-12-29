@@ -77,7 +77,7 @@ My work covers data preparation, model evaluation, prediction endpoints, input v
 
 `Python` · `Scikit-learn` · `FastAPI` · `React` · `Pandas` · `pytest`
 
-[Project code](https://github.com/MrNague/Immobilien-Vorhersage-projekt)
+[Project code](https://github.com/MrNague/Immobilien-Vorhersage-projekt) · [Live application](https://immolens.naguepc.de/)
 
 ### YOLO Webcam Detection
 
