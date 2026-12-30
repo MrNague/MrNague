@@ -67,17 +67,19 @@ The application combines public transport timetables, population data and OpenSt
 
 ### ImmoLens
 
-**End-to-End ML Engineering · Ongoing prototype**
+**Full-Stack & ML Engineering · Ongoing team project**
 
-ImmoLens is an application for experimenting with residential property price estimation. It combines a Random Forest regression model, a FastAPI backend and a React frontend.
+ImmoLens shows a reference price for apartments in Berlin. It multiplies the floor area by the official average price per square metre (€5,511 in 2025) and shows the source next to the result.
 
-My work covers data preparation, model evaluation, prediction endpoints, input validation and automated tests. Prediction history and explanations of the model's methodology are still being developed.
+The first version used a machine-learning model trained on synthetic data. I took it off the valuation page because I found no open German dataset with enough detail on individual sales. **An official average that people can check is more honest than a precise-looking estimate based on invented data.**
 
-**The model currently uses synthetic training data.** Its predictions are intended to test the application workflow, not to estimate actual property values.
+The model is now a separate demo, clearly marked as synthetic. On the 1,200 most recent synthetic listings, held out from training, its mean error is 11.3%, compared with 16.6% for a simple price-per-m² calculation. This says nothing about real prices.
 
-`Python` · `Scikit-learn` · `FastAPI` · `React` · `Pandas` · `pytest`
+I lead the project and work on data selection, the model and the backend. Teammates designed the frontend and worked on data protection and security.
 
-[Project code](https://github.com/MrNague/Immobilien-Vorhersage-projekt) · [Live application](https://immolens.naguepc.de/)
+`Python` · `scikit-learn` · `FastAPI` · `React` · `TypeScript` · `Docker` · `GitHub Actions`
+
+[Project code](https://github.com/MrNague/ImmoLens) · [Live application](https://immolens.naguepc.de/) · [Case study](https://portfolio.naguepc.de/immolens.html)
 
 ### YOLO Webcam Detection
 
