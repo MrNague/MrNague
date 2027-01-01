@@ -39,6 +39,23 @@ A revised peer beta and further evaluation features, including LLM evaluation, a
 
 [Project code](https://github.com/MrNague/speech-llm-quality-lab)
 
+### JobRadar
+
+**Retrieval & RAG Engineering · Prototype**
+
+JobRadar helps students find working-student jobs. It checks whether a posting is still open, ranks postings against a profile and answers questions with the passages it used.
+
+- Keyword, character n-gram and dense retrieval, combined with rank fusion
+- Extractive answers with sources, or a prompt for a language model
+- Retrieval evaluation with hit@k and MRR
+- No application is sent without explicit confirmation
+
+The test sets are small: 15 queries over 8 made-up postings. They show how the methods behave, not how well they work on real postings.
+
+`Python` · `RAG` · `Hybrid search` · `FastAPI` · `pytest`
+
+[Project code](https://github.com/MrNague/jobradar)
+
 ### Minimal Dependency Dataset Library for PyTorch
 
 **AI Infrastructure & Performance Engineering · Completed Bachelor Project at DFKI**
