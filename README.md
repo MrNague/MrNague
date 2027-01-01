@@ -81,18 +81,6 @@ I lead the project and work on data selection, the model and the backend. Teamma
 
 [Project code](https://github.com/MrNague/ImmoLens) · [Live application](https://immolens.naguepc.de/) · [Case study](https://portfolio.naguepc.de/immolens.html)
 
-### YOLO Webcam Detection
-
-**Computer Vision Engineering · Application prototype**
-
-A modular webcam application using YOLOv8 and OpenCV for real-time object detection. It includes person filtering, configurable alert conditions, screenshot capture and FPS statistics.
-
-The project explores how model inference, live data capture and application logic can be integrated into a functional AI system.
-
-`Python` · `YOLOv8` · `OpenCV`
-
-[Project code](https://github.com/MrNague/yolo-webcam-detection)
-
 ## University and community
 
 - **B.Sc. Computer Science, RPTU Kaiserslautern-Landau.** Coursework includes algorithms, machine learning, software systems and data visualization.
