@@ -84,13 +84,13 @@ The application combines public transport timetables, population data and OpenSt
 
 ### ImmoLens
 
-**Full-Stack & ML Engineering · Ongoing team project**
+**Full-Stack & ML Engineering · Completed team project**
 
 ImmoLens shows a reference price for apartments in Berlin. It multiplies the floor area by the official average price per square metre (€5,511 in 2025) and shows the source next to the result.
 
 The first version used a machine-learning model trained on synthetic data. I took it off the valuation page because I found no open German dataset with enough detail on individual sales. **An official average that people can check is more honest than a precise-looking estimate based on invented data.**
 
-The model is now a separate demo, clearly marked as synthetic. On the 1,200 most recent synthetic listings, held out from training, its mean error is 11.3%, compared with 16.6% for a simple price-per-m² calculation. This says nothing about real prices.
+The model stays available as a separate demo, clearly marked as synthetic. On the 1,200 most recent synthetic listings, held out from training, its mean error is 11.3%, compared with 16.6% for a simple price-per-m² calculation. This says nothing about real prices.
 
 I lead the project and work on data selection, the model and the backend. Teammates designed the frontend and worked on data protection and security.
 
